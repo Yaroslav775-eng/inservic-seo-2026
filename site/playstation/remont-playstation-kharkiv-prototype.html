@@ -71,7 +71,54 @@ dialog .actions{margin:12px 0 6px;gap:8px}dialog .button{padding:10px 13px}dialo
 }
 @media(max-width:359px){.start .actions{grid-template-columns:1fr}.models button{font-size:12px}.header-phone{font-size:11px}.logo{width:118px}.rates th,.rates td{font-size:13px}}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","name":"Ремонт PlayStation у Харкові","serviceType":"Ремонт PS4, PS5 та геймпадів","provider":{"@type":"Organization","name":"InService","url":"https://inservic.com.ua/"},"areaServed":{"@type":"City","name":"Харків"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Чи можна дізнатися ціну ремонту HDMI за фотографією?","acceptedAnswer":{"@type":"Answer","text":"На фото можна побачити, чи пошкоджений роз’єм. Стан контактів і доріжок на платі не завжди видно зовні. Саме тому заміна порту й ремонт плати можуть коштувати по-різному."}},{"@type":"Question","name":"Чи варто ремонтувати геймпад замість купівлі нового?","acceptedAnswer":{"@type":"Answer","text":"Якщо проблема лише в одному стіку, порівняйте вартість його заміни разом із деталлю з ціною іншого геймпада. Якщо одночасно не тримає заряд акумулятор або не працюють кнопки, спершу дізнайтеся суму за всі роботи."}},{"@type":"Question","name":"Чи збережеться мій прогрес у грі?","acceptedAnswer":{"@type":"Answer","text":"Це залежить від несправності та стану сховища. Якщо консоль працює стабільно, зробіть резервну копію. Попередьте майстра, якщо на консолі є важливі збереження, і окремо погодьте будь-яке скидання системи. Пароль PSN повідомляти не потрібно."}},{"@type":"Question","name":"Чи можна принести лише геймпад?","acceptedAnswer":{"@type":"Answer","text":"Назвіть модель і опишіть проблему. Якщо контролер втрачає зв’язок, зазначте також модель консолі й чи працює підключення через USB. Майстер підкаже, чи потрібен увесь комплект."}},{"@type":"Question","name":"Скільки триватиме ремонт і яка гарантія?","acceptedAnswer":{"@type":"Answer","text":"Строк залежить від несправності та наявності запчастин. Після діагностики погодьте дату готовності, загальну суму й умови гарантії на роботу та деталі."}},{"@type":"Question","name":"Чи приймаєте версії Slim і Pro?","acceptedAnswer":{"@type":"Answer","text":"Перед візитом повідомте точну модель або надішліть фото маркування без серійного номера. Це допоможе уточнити можливість ремонту саме вашої версії та наявність сумісних деталей."}},{"@type":"Question","name":"Як уточнити адресу приймання в Харкові та погодити відправлення з іншого міста?","acceptedAnswer":{"@type":"Answer","text":"Зателефонуйте в InService до поїздки, щоб уточнити адресу приймання PlayStation. Перед відправленням з іншого міста погодьте з майстром можливість пересилання, реквізити, комплектацію й оплату доставки в обидва боки."}}]}]}</script>
+<style>
+#situations h2{margin-bottom:10px}
+.models button{justify-content:flex-start;padding:8px 12px;text-align:left;gap:14px}
+.models small{display:block;font:400 13px/1.35 var(--body-font);margin-top:5px;color:#565656}
+.version{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:14px 0 0;font-size:14px}
+.version select{padding:9px 30px 9px 10px;border:1px solid #bbb;background:#fff;color:inherit;font:inherit;border-radius:3px}
+.faultHeader{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:15px 0 6px}
+.faultHeader h3{margin:0}.picker{gap:15px}.faults{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px;align-items:start}
+.faults summary{min-height:60px;font-size:15px}.faults details:not([open]) summary:hover{color:var(--action)}
+.worklist,.servicePair,.comparison{display:grid;gap:24px 36px;grid-template-columns:repeat(2,minmax(0,1fr));font-size:15px}
+.worklist,.comparison{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 32px}
+.worklist article,.comparison>div{border-top:2px solid #e8e8e8;padding-top:16px}
+.worklist h3,.comparison h3{font-size:18px}.worklist p,.comparison p,.servicePair p{margin-bottom:10px}
+.servicePair h3{display:flex;align-items:center;gap:12px}.servicePair .thumb{width:74px}
+#cleaning .servicePair,#gamepads .servicePair{gap:0 40px}
+.morePS{margin:20px 0 0;font-size:15px}.morePS a{display:inline-block}
+.comparison>div{border-color:var(--orange)}.comparison strong{color:#9e370d}
+#visit .servicePair>div+div,#terms .servicePair>div+div{border-left:1px solid var(--line);padding-left:30px}
+#handover .stepsPS{margin-bottom:0}
+@media(max-width:980px){
+.models button{gap:6px;padding:8px}.models small{font-size:12px}
+.faults{column-gap:22px}.worklist{grid-template-columns:1fr 1fr}.comparison{gap:15px}
+}
+@media(max-width:800px){
+.faults,.comparison{grid-template-columns:1fr}.models button{gap:14px}
+.version select{font-size:16px}.comparison>div{border:0;border-left:3px solid var(--orange);padding:4px 0 4px 14px}
+.faults summary{min-height:48px}.worklist,.servicePair{gap:18px}
+}
+@media(max-width:620px){
+.worklist,.servicePair{grid-template-columns:1fr}.models button{gap:5px;padding:7px 4px}
+.models small{font-size:11px}.models .thumb{width:30%}
+#visit .servicePair>div+div,#terms .servicePair>div+div{border:0;padding:0}
+#cleaning .servicePair,#gamepads .servicePair{gap:14px}.servicePair .thumb{width:55px}
+.faultHeader{display:block;margin:20px 0 0}.enabled .picker{min-height:42px}
+.version{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;font-size:13px}
+.version select{padding:9px 2px;width:100%}.servicePair h3,.worklist h3{font-size:18px}
+.start nav{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}
+}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","name":"Ремонт PlayStation у Харкові","serviceType":"Ремонт PS4, PS5 та геймпадів","provider":{"@type":"Organization","name":"InService","url":"https://inservic.com.ua/"},"areaServed":{"@type":"City","name":"Харків"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Скільки коштує чистка PS5 у Харкові?","acceptedAnswer":{"@type":"Answer","text":"Попередня ціна в InService за чистку PS5 від пилу без заміни термоінтерфейсу становить від 750 грн. Чистка із заміною термоінтерфейсу коштує від 1 850 грн за комплекс. Це два варіанти, а не дві суми до сплати."}},{"@type":"Question","name":"Чи можна дізнатися ціну до візиту?","acceptedAnswer":{"@type":"Answer","text":"Для чистки або заміни стіка є попередній прайс. Якщо консоль не вмикається, точну суму зазвичай можна визначити лише після перевірки. До візиту запитайте про оплату діагностики в разі відмови від ремонту."}},{"@type":"Question","name":"Що робити, якщо після ремонту проблема повернулася?","acceptedAnswer":{"@type":"Answer","text":"Зверніться до виконавця, зазначеного в документі про ремонт. Назвіть модель, дату ремонту й умови, за яких знову виникла проблема. Домовтеся про повторну перевірку та уточніть, чи діє гарантія на цю роботу."}},{"@type":"Question","name":"Чи можна дізнатися ціну ремонту HDMI за фотографією?","acceptedAnswer":{"@type":"Answer","text":"На фото можна побачити, чи пошкоджений роз’єм. Стан контактів і доріжок на платі не завжди видно зовні. Саме тому заміна порту й ремонт плати можуть коштувати по-різному."}},{"@type":"Question","name":"Чи збережеться мій прогрес у грі?","acceptedAnswer":{"@type":"Answer","text":"Це залежить від несправності та стану сховища. Якщо консоль працює стабільно, зробіть резервну копію. Попередьте майстра, якщо на консолі є важливі збереження, і окремо погодьте будь-яке скидання системи. Пароль PSN повідомляти не потрібно."}},{"@type":"Question","name":"Чи можна принести лише геймпад?","acceptedAnswer":{"@type":"Answer","text":"Назвіть модель і опишіть проблему. Якщо контролер втрачає зв’язок, зазначте також модель консолі й чи працює підключення через USB. Майстер підкаже, чи потрібен увесь комплект."}},{"@type":"Question","name":"Скільки триватиме ремонт і яка гарантія?","acceptedAnswer":{"@type":"Answer","text":"Строк залежить від несправності та наявності запчастин. Після діагностики погодьте дату готовності, загальну суму й умови гарантії на роботу та деталі."}},{"@type":"Question","name":"Чи приймаєте версії Slim і Pro?","acceptedAnswer":{"@type":"Answer","text":"Перед візитом повідомте точну модель або надішліть фото маркування без серійного номера. Це допоможе уточнити можливість ремонту саме вашої версії та наявність сумісних деталей."}}]}]}</script>
+<!-- InService | Передача верстальнику
+Сторінка послуги, UA, Харків. Основний запит: ремонт PlayStation Харків.
+Кластери: PS4/PS5, чистка, HDMI, DualSense/DualShock 4. Title, description, H1 та JSON-LD в HTML.
+Зберегти єдину сторінку, нативні details і ID якорів. Підставити штатні шапку, банер та підвал один раз.
+На прототипі залишити noindex. Для WP узгодити URL і canonical, перевірити дублювання schema у Rank Math.
+До перенесення: підтвердити перелік моделей і робіт, прайс, матеріали, діагностику, гарантію, строки, пункт приймання та доставку.
+Не публікувати історії без даних. Після #choice: фото з дозволом, модель, симптом, висновок, ремонт, фактична сума, строк і тест. Відгуки лише з першоджерел.
+-->
 </head><body>
 <div class="draft">Прототип InService · Перелік робіт, ціни та умови приймання ще не затверджено</div>
 <a class="skip-link" href="#content">Перейти до змісту</a><div class="topbar"><div class="wrap topbar-inner"><div class="topbar-address"><span>Сервісний центр InService у Харкові</span><span>Адресу приймання PlayStation уточніть телефоном</span></div><a href="mailto:inservice.vip@gmail.com">inservice.vip@gmail.com</a><a href="https://t.me/inservice17">Telegram</a></div></div>
@@ -82,46 +129,22 @@ dialog .actions{margin:12px 0 6px;gap:8px}dialog .button{padding:10px 13px}dialo
 <section class="start">
 <article>
 <h2>Ремонт PS4, PS5 та геймпадів</h2>
-<p>Телевізор не бачить консоль, PS5 вимикається під час гри чи стік тягне вбік? Опишіть, що відбувається. Знати назву несправної деталі не потрібно.</p>
+<p>Немає зображення через HDMI, консоль вимикається в грі чи стік тягне вбік? Оберіть свою модель або напишіть майстру InService.</p>
 <div class="actions"><a class="button" href="tel:+380676526004">Зателефонувати</a><a class="button secondary" href="https://t.me/inservice17" data-chat>Написати в Telegram</a></div>
-<nav aria-label="На сторінці"><a href="#price">Ціни на ремонт</a><a href="#situations">Знайти свою проблему</a><a href="#handover">Як здати в ремонт</a></nav>
+<nav aria-label="На сторінці"><a href="#price">Ціни на ремонт</a><a href="#situations">Знайти свою проблему</a><a href="#services">Види ремонту</a><a href="#visit">Куди звернутися</a></nav>
 </article>
 <div class="products"><img src="devices.png" width="1254" height="1254" alt="Ілюстрація: консолі PS5, PS4 та геймпад DualSense" fetchpriority="high"></div></section>
-<section class="section" id="price">
-<h2>Скільки коштує ремонт PlayStation?</h2>
-<p class="pre">Попередній прайс InService. Перед ремонтом уточніть повну суму за роботу, матеріали та запчастини.</p>
-<div class="rates">
-<div><table><caption>Консолі PS4 та PS5</caption><tbody>
-<tr><th scope="row">PS5: чистка від пилу без заміни термоінтерфейсу</th><td>від 750 грн</td></tr>
-<tr><th scope="row">PS5: чистка із заміною термоінтерфейсу</th><td>від 1 850 грн</td></tr>
-<tr><th scope="row">PS4: чистка із заміною термопасти</th><td>від 1 050 грн</td></tr>
-<tr><th scope="row">Заміна вентилятора</th><td>від 750 грн</td></tr>
-<tr><th scope="row">Відновлення системного ПЗ</th><td>від 750 грн</td></tr>
-<tr><th scope="row">Ремонт або заміна роз’єму HDMI</th><td>Після огляду</td></tr>
-<tr><th scope="row">Ремонт блока живлення чи плати</th><td>Після огляду</td></tr>
-<tr><th scope="row">Ремонт дисковода</th><td>Після огляду</td></tr>
-</tbody></table>
-<p class="note"><strong>Яку чистку обрати для PS5?</strong> Якщо достатньо прибрати пил, орієнтир становить від 750 грн. Чистка із заміною термоінтерфейсу коштує від 1 850 грн за комплекс. Ці суми не додаються. Сам шум вентилятора ще не означає, що потрібна заміна.</p></div>
-<div><table><caption>Геймпади</caption><tbody>
-<tr><th scope="row">Заміна стіка DualSense</th><td>від 850 грн</td></tr>
-<tr><th scope="row">Заміна стіка DualShock 4</th><td>від 550 грн</td></tr>
-</tbody></table>
-<p class="note">Якщо дрейфує один стік, вкажіть, який саме: лівий чи правий. Уточніть, чи входить у ціну сам стік і скільки коштує заміна одного або обох.</p>
-<a class="askPrice" href="https://t.me/inservice17?text=%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C!%20%D0%A1%D0%BA%D1%96%D0%BB%D1%8C%D0%BA%D0%B8%20%D0%BA%D0%BE%D1%88%D1%82%D1%83%D1%94%20%D0%B7%D0%B0%D0%BC%D1%96%D0%BD%D0%B0%20%D0%BE%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%81%D1%82%D1%96%D0%BA%D0%B0%20%D1%80%D0%B0%D0%B7%D0%BE%D0%BC%20%D1%96%D0%B7%20%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%8E%3F%20%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%20%D0%B3%D0%B5%D0%B9%D0%BC%D0%BF%D0%B0%D0%B4%D0%B0%3A%20">Уточнити ціну за один стік</a>
-<aside class="diag"><h3>Скільки коштує діагностика без ремонту?</h3>
-<p>Якщо консоль не вмикається або немає зображення, ціну ремонту за одним симптомом не визначити. До візиту дізнайтеся, скільки потрібно буде сплатити, якщо ви відмовитеся від ремонту.</p>
-<a class="askPrice" href="https://t.me/inservice17?text=%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C!%20%D0%A1%D0%BA%D1%96%D0%BB%D1%8C%D0%BA%D0%B8%20%D0%BA%D0%BE%D1%88%D1%82%D1%83%D1%94%20%D0%B4%D1%96%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0%20PlayStation%2C%20%D1%8F%D0%BA%D1%89%D0%BE%20%D1%8F%20%D0%B2%D1%96%D0%B4%D0%BC%D0%BE%D0%B2%D0%BB%D1%8E%D1%81%D1%8F%20%D0%B2%D1%96%D0%B4%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%3F%20%D0%A7%D0%B8%20%D0%B2%D1%85%D0%BE%D0%B4%D0%B8%D1%82%D1%8C%20%D0%B2%D0%BE%D0%BD%D0%B0%20%D0%B4%D0%BE%20%D0%B7%D0%B0%D0%B3%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%97%20%D1%81%D1%83%D0%BC%D0%B8%2C%20%D1%8F%D0%BA%D1%89%D0%BE%20%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D0%B6%D1%83%D1%81%D1%8F%3F">Запитати про вартість діагностики</a></aside></div>
-</div></section>
 <section class="section" id="situations">
-<h2>Що сталося з вашим пристроєм?</h2>
-<p class="with-js">Виберіть модель або одразу відкрийте свій випадок. Повідомлення майстру можна відредагувати перед надсиланням.</p>
+<h2>Яка у вас PlayStation?</h2>
+<p>Для PS4 і PS5 важлива версія консолі. Якщо не знаєте її точно, достатньо назвати модель або надіслати фото маркування без серійного номера. Приймання конкретної версії підтвердьте до візиту.</p>
 <div class="models" role="group" aria-label="Вибір моделі">
-<button type="button" aria-pressed="false" data-group="console" data-model="PS5"><span class="thumb" aria-hidden="true" style="--x:0%"></span>PS5</button>
-<button type="button" aria-pressed="false" data-group="console" data-model="PS4"><span class="thumb" aria-hidden="true" style="--x:33.333333333333336%"></span>PS4</button>
-<button type="button" aria-pressed="false" data-group="pad" data-model="DualSense"><span class="thumb" aria-hidden="true" style="--x:66.66666666666667%"></span>DualSense</button>
-<button type="button" aria-pressed="false" data-group="pad" data-model="DualShock 4"><span class="thumb" aria-hidden="true" style="--x:100%"></span>DualShock 4</button>
+<button type="button" aria-pressed="false" data-group="console" data-model="PS5"><span class="thumb" aria-hidden="true" style="--x:0%"></span><span>PS5<small aria-hidden="true">Slim, Pro, Digital Edition</small></span></button>
+<button type="button" aria-pressed="false" data-group="console" data-model="PS4"><span class="thumb" aria-hidden="true" style="--x:33.333333333333336%"></span><span>PS4<small aria-hidden="true">PS4, Slim, Pro</small></span></button>
+<button type="button" aria-pressed="false" data-group="pad" data-model="DualSense"><span class="thumb" aria-hidden="true" style="--x:66.66666666666667%"></span><span>DualSense<small aria-hidden="true">Геймпад PS5</small></span></button>
+<button type="button" aria-pressed="false" data-group="pad" data-model="DualShock 4"><span class="thumb" aria-hidden="true" style="--x:100%"></span><span>DualShock 4<small aria-hidden="true">Геймпад PS4</small></span></button>
 </div>
-<div class="picker with-js"><span role="status" id="selection">Усі пристрої</span><button id="all" type="button" hidden>Показати всі</button></div>
+<div class="version" hidden><label for="version">Версія консолі</label><select id="version"></select><label class="disk" for="drive">Дисковод</label><select id="drive"><option value="">Не знаю</option><option value="yes">Є</option><option value="no">Немає</option></select></div>
+<div class="faultHeader"><h3>Що не працює?</h3><div class="picker with-js"><span role="status" id="selection">Усі пристрої</span><button id="all" type="button" hidden>Показати всі</button></div></div>
 <div class="faults">
 <details class="fault" id="ps-off" data-type="console">
 <summary>Консоль вимикається під час гри</summary>
@@ -159,6 +182,9 @@ dialog .actions{margin:12px 0 6px;gap:8px}dialog .button{padding:10px 13px}dialo
 <p><strong>Як оцінити результат:</strong> Після перезапуску консоль проходить той етап, де зависала. Якщо важливі збереження, перевірте їх у своєму профілі до того, як заберете пристрій.</p>
 <p class="estimate">Попередня ціна. Відновлення системного ПЗ: від 750 грн, якщо збій програмний.</p>
 <button class="button" type="button" data-write="Консоль не завантажується або показує помилку. Важливо зберегти дані" data-question="Чи можна почати перевірку без скидання системи й окремо погодити дії, які можуть стерти дані?">Написати майстру</button></div></details>
+<details class="fault" id="ps-network" data-type="console"><summary>PlayStation не бачить Wi-Fi або втрачає зв’язок</summary><div class="explain"><p>Чи працює інтернет на інших пристроях у тій самій мережі? Якщо доступний кабель, повідомте, чи з ним проблема повторюється.</p><p><strong>Що перевірити в сервісі:</strong> Чи зникає саме мережа, чи лише з’єднання з окремою грою. Якщо одночасно відключається геймпад, згадайте й про це.</p><p><strong>Як оцінити результат:</strong> Після перезапуску консоль підключається до мережі, а з’єднання не переривається під час гри.</p><button class="button" type="button" data-write="Є проблема з підключенням до Wi-Fi" data-question="Чи можна перевірити бездротове підключення консолі?">Написати майстру</button></div></details>
+<details class="fault" id="ps-usb" data-type="console"><summary>Консоль не розпізнає пристрій через USB</summary><div class="explain"><p>Вкажіть, який порт не працює та що саме підключали. Якщо геймпад заряджається, це ще не означає, що кабель передає дані.</p><p><strong>Що перевірити в сервісі:</strong> Чи розпізнає консоль пристрій з іншим сумісним кабелем і чи є різниця між портами.</p><p><strong>Як оцінити результат:</strong> Той самий пристрій працює через потрібний порт, зокрема після повторного підключення.</p><button class="button" type="button" data-write="Консоль не розпізнає пристрій через USB" data-question="Чи потрібно принести мій кабель та пристрій разом із консоллю?">Написати майстру</button></div></details>
+<details class="fault" id="ps-storage" data-type="console"><summary>Помилка сховища або бракує місця для ігор</summary><div class="explain"><p>Брак вільного місця і помилка читання даних потребують різних рішень. Напишіть модель, текст повідомлення та чи важливо зберегти ігровий прогрес.</p><p><strong>Що перевірити в сервісі:</strong> Чи йдеться про несправність накопичувача або розширення пам’яті. Для заміни HDD чи встановлення SSD уточніть сумісність із вашою версією PlayStation та можливість перенесення даних.</p><p><strong>Як оцінити результат:</strong> Консоль бачить потрібний обсяг сховища, гра запускається, а доступ до збережень відповідає тому, про що домовилися.</p><button class="button" type="button" data-write="Маю питання щодо сховища PlayStation" data-question="Чи можу я замінити або додати накопичувач у своїй моделі без втрати збережень?">Написати майстру</button></div></details>
 <details class="fault" id="ps-drift" data-type="pad">
 <summary>Стік тягне вбік, камера рухається сама</summary>
 <div class="explain"><p>Купувати новий геймпад одразу не обов’язково. Якщо персонаж іде вбік лише в одній грі, спершу перевірте її налаштування керування.</p><p><strong>Що перевірити в сервісі:</strong> Чи повертаються обидві осі в центр, чи немає стрибків сигналу та як реагує стік на повне відхилення. Це допомагає відрізнити знос від налаштувань гри.</p>
@@ -196,22 +222,104 @@ dialog .actions{margin:12px 0 6px;gap:8px}dialog .button{padding:10px 13px}dialo
 
 <button class="button" type="button" data-write="Не бачу своєї проблеми в переліку. Опишу її окремо" data-question="Як можна відтворити й перевірити цю проблему разом?">Написати майстру</button></div></details>
 </div></section>
+
+<section class="section" id="price">
+<h2>Скільки коштує ремонт PlayStation?</h2>
+<p class="pre">Попередній прайс InService. Перед ремонтом уточніть повну суму за роботу, матеріали та запчастини.</p>
+<div class="rates">
+<div><table><caption>Консолі PS4 та PS5</caption><tbody>
+<tr><th scope="row">PS5: чистка від пилу без заміни термоінтерфейсу</th><td>від 750 грн</td></tr>
+<tr><th scope="row">PS5: чистка із заміною термоінтерфейсу</th><td>від 1 850 грн</td></tr>
+<tr><th scope="row">PS4: чистка із заміною термопасти</th><td>від 1 050 грн</td></tr>
+<tr><th scope="row">Заміна вентилятора</th><td>від 750 грн</td></tr>
+<tr><th scope="row">Відновлення системного ПЗ</th><td>від 750 грн</td></tr>
+<tr><th scope="row">Ремонт або заміна роз’єму HDMI</th><td>Після огляду</td></tr>
+<tr><th scope="row">Ремонт блока живлення чи плати</th><td>Після огляду</td></tr>
+<tr><th scope="row">Ремонт дисковода</th><td>Після огляду</td></tr>
+</tbody></table>
+<p class="note">Ціни на дві чистки PS5 не додаються. <a class="askPrice" href="#cleaning">Чим відрізняються варіанти?</a></p></div>
+<div><table><caption>Геймпади</caption><tbody>
+<tr><th scope="row">Заміна стіка DualSense</th><td>від 850 грн</td></tr>
+<tr><th scope="row">Заміна стіка DualShock 4</th><td>від 550 грн</td></tr>
+</tbody></table>
+<p class="note">Якщо дрейфує один стік, вкажіть, який саме: лівий чи правий. Уточніть, чи входить у ціну сам стік і скільки коштує заміна одного або обох.</p>
+<a class="askPrice" href="https://t.me/inservice17?text=%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C!%20%D0%A1%D0%BA%D1%96%D0%BB%D1%8C%D0%BA%D0%B8%20%D0%BA%D0%BE%D1%88%D1%82%D1%83%D1%94%20%D0%B7%D0%B0%D0%BC%D1%96%D0%BD%D0%B0%20%D0%BE%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE%20%D1%81%D1%82%D1%96%D0%BA%D0%B0%20%D1%80%D0%B0%D0%B7%D0%BE%D0%BC%20%D1%96%D0%B7%20%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D1%8E%3F%20%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%20%D0%B3%D0%B5%D0%B9%D0%BC%D0%BF%D0%B0%D0%B4%D0%B0%3A%20">Уточнити ціну за один стік</a>
+<aside class="diag"><h3>Як дізнатися ціну діагностики?</h3>
+<p>Для PlayStation тариф ще не підтверджено. Запитайте, скільки коштує перевірка без ремонту та чи зарахують цю суму, якщо ви погодитеся на роботи.</p>
+<a class="askPrice" href="https://t.me/inservice17?text=%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C!%20%D0%A1%D0%BA%D1%96%D0%BB%D1%8C%D0%BA%D0%B8%20%D0%BA%D0%BE%D1%88%D1%82%D1%83%D1%94%20%D0%B4%D1%96%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D0%B0%20PlayStation%2C%20%D1%8F%D0%BA%D1%89%D0%BE%20%D1%8F%20%D0%B2%D1%96%D0%B4%D0%BC%D0%BE%D0%B2%D0%BB%D1%8E%D1%81%D1%8F%20%D0%B2%D1%96%D0%B4%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%3F%20%D0%A7%D0%B8%20%D0%B2%D1%85%D0%BE%D0%B4%D0%B8%D1%82%D1%8C%20%D0%B2%D0%BE%D0%BD%D0%B0%20%D0%B4%D0%BE%20%D0%B7%D0%B0%D0%B3%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%97%20%D1%81%D1%83%D0%BC%D0%B8%2C%20%D1%8F%D0%BA%D1%89%D0%BE%20%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D0%B6%D1%83%D1%81%D1%8F%3F">Запитати про вартість діагностики</a></aside></div>
+</div></section>
+<section class="section" id="services">
+<h2>Ремонт консолей PlayStation: що впливає на вартість</h2>
+<div class="worklist">
+<article><h3>Роз’єм HDMI та зображення</h3><p>Є звук, але екран чорний? Якщо роз’єм пошкоджений, варто окремо оцінити заміну порту та відновлення контактів на платі.</p><a href="#ps-hdmi" class="askPrice jump">Немає сигналу</a></article>
+<article><h3>Живлення та плата</h3><p>Консоль не реагує на кнопку чи подає сигнал і гасне? Для оцінки ремонту важливо, як поводиться індикатор у перші секунди.</p><a href="#ps-power" class="askPrice jump">Не вмикається</a></article>
+<article><h3>Дисковод</h3><p>Якщо один диск не читається, а інші працюють, не поспішайте міняти привід. Повідомте, чи консоль приймає диск і чи повертає його.</p><a href="#ps-disc" class="askPrice jump">Не читає диски</a></article>
+<article><h3>Система та збереження</h3><p>Якщо PlayStation зависла після оновлення, сфотографуйте код помилки. Скажіть майстру, чи є локальні збереження без резервної копії.</p><a href="#ps-system" class="askPrice jump">Зависла під час запуску</a></article>
+<article><h3>Після потрапляння рідини</h3><p>Не вмикайте пристрій і не підключайте його до зарядки. Напишіть, що пролилося, коли це сталося і чи працював тоді пристрій.</p><a href="#ps-water" class="askPrice jump">Як описати пошкодження</a></article>
+<article><h3>Після іншого сервісу</h3><p>Якщо вже є висновок або кошторис, додайте його до звернення без особистих даних. Зазначте, що раніше міняли та чи змінився симптом.</p><a href="https://t.me/inservice17?text=%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C!%20%D0%A7%D0%B8%20%D0%BC%D0%BE%D0%B6%D0%BD%D0%B0%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B0%D1%82%D0%B8%20PlayStation%20%D0%BD%D0%B0%20%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D0%BD%D1%83%20%D0%B4%D1%96%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D1%83%20%D0%BF%D1%96%D1%81%D0%BB%D1%8F%20%D1%96%D0%BD%D1%88%D0%BE%D0%B3%D0%BE%20%D1%81%D0%B5%D1%80%D0%B2%D1%96%D1%81%D1%83%3F%20%D0%AF%D0%BA%D1%96%20%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8%20%D0%B4%D0%BE%D0%B4%D0%B0%D1%82%D0%B8%3F" class="askPrice">Запитати про повторну діагностику</a></article>
+</div><p class="morePS">Також можна уточнити можливість ремонту або модернізації: <a class="askPrice jump" href="#ps-network">Wi-Fi</a> · <a class="askPrice jump" href="#ps-usb">порти USB</a> · <a class="askPrice jump" href="#ps-storage">HDD та SSD</a>.</p></section>
+<section class="section" id="cleaning"><h2>Чистка PS4 та PS5: який варіант потрібен?</h2>
+<div class="servicePair">
+<article><h3><span class="thumb" style="--x:33.3333%" aria-hidden="true"></span>Чистка PS4</h3>
+<p>За попереднім прайсом очищення PS4 від пилу із заміною термопасти коштує <strong>від 1 050 грн</strong>. Якщо чути скрегіт або тріск, окремо варто перевірити вентилятор.</p>
+<a href="#ps-hot" data-for="PS4" class="askPrice jump">Консоль сильно гуде</a></article>
+<article><h3><span class="thumb" style="--x:0%" aria-hidden="true"></span>Чистка PS5</h3>
+<p>Очищення PS5 від пилу без заміни термоінтерфейсу коштує <strong>від 750 грн</strong> за попереднім прайсом. Якщо потрібна й заміна термоінтерфейсу, орієнтир за комплекс становить <strong>від 1 850 грн</strong>. Сам шум не доводить, що потрібна дорожча послуга.</p>
+<a href="#ps-off" data-for="PS5" class="askPrice jump">PS5 вимикається під час гри</a></article>
+</div></section>
+<section class="section" id="gamepads"><h2>Ремонт геймпадів DualSense та DualShock 4</h2>
+<div class="servicePair">
+<article><h3><span class="thumb" style="--x:66.6667%" aria-hidden="true"></span>DualSense для PS5</h3>
+<p>Заміна стіка DualSense за попереднім прайсом коштує <strong>від 850 грн</strong>. Якщо проблема з L2 або R2, уточніть, що саме змінилося: кнопка заїдає, не реагує чи зник опір під час гри.</p>
+<a href="#ps-key" data-for="DualSense" class="askPrice jump">Не реагує кнопка або тригер</a></article>
+<article><h3><span class="thumb" style="--x:100%" aria-hidden="true"></span>DualShock 4 для PS4</h3>
+<p>Заміна стіка DualShock 4 за попереднім прайсом коштує <strong>від 550 грн</strong>. Якщо геймпад вимикається без кабелю, причина може бути в акумуляторі, роз’ємі або ланцюгу заряджання.</p>
+<a href="#ps-charge" data-for="DualShock 4" class="askPrice jump">Геймпад не тримає заряд</a></article>
+</div>
+<p class="morePS">Інші проблеми: <a href="#ps-drift" class="askPrice jump">дрейф стіка</a> · <a href="#ps-pair" class="askPrice jump">втрата зв’язку з консоллю</a></p></section>
+<section class="section" id="choice"><h2>Ремонтувати чи купувати інший пристрій?</h2>
+<p>Порівнюйте не стартову ціну з прайсу, а повний кошторис із вартістю справного пристрою тієї ж моделі. Ось три приклади, коли це змінює рішення.</p>
+<div class="comparison">
+<div><h3>На PS5 немає зображення</h3><p>Якщо пошкоджений лише HDMI, порівняйте вартість заміни порту. Якщо постраждала й плата, попросіть окрему оцінку її відновлення.</p><strong>Перевірка:</strong> після перезапуску в грі є і звук, і стабільне зображення.</div>
+<div><h3>PS4 шумить і вимикається</h3><p>Уточніть, чи достатньо чистки та чи справний вентилятор. Якщо потрібен ще й ремонт живлення, попросіть порахувати всі роботи разом.</p><strong>Перевірка:</strong> консоль працює в грі, де раніше вимикалась.</div>
+<div><h3>Стік DualSense тягне вбік</h3><p>Якщо решта геймпада працює, дізнайтеся ціну за один стік із деталлю. Якщо зношені обидва й акумулятор, порівняйте всю суму з ціною іншого геймпада.</p><strong>Перевірка:</strong> коли відпускаєте стік, камера зупиняється.</div>
+</div></section>
 <section class="section" id="handover"><h2>Як здати PlayStation у ремонт у Харкові</h2>
 <ol class="stepsPS">
 <li><h3>Перед візитом</h3><p>Назвіть модель і опишіть несправність. Якщо є код помилки, надішліть фото екрана. Уточніть адресу приймання та чи потрібні кабелі й геймпад.</p></li>
 <li><h3>Після діагностики</h3><p>З’ясуйте, що саме не працює. Погодьте загальну вартість із деталями, строк ремонту та гарантію, перш ніж давати згоду на роботи.</p></li>
 <li><h3>Коли забираєте пристрій</h3><p>Перевірте, чи зникла проблема. Якщо PS5 вимикалася через 20 хвилин гри, самого запуску меню замало. Запитайте, як довго консоль тестували у грі.</p></li>
 </ol>
-<a class="askPrice" href="https://inservic.com.ua/umovy-nadannia-posluh-ta-vidpovidalnist-storin/">Умови надання послуг InService</a></section>
+</section>
+<section class="section" id="terms"><h2>Запчастини, строки та гарантія</h2>
+<div class="servicePair">
+<div><h3>Що входить у кошторис?</h3>
+<p>Попросіть розділити діагностику, роботу й деталі. Якщо цікавлять стіки на датчиках Холла, запитайте, чи доступні вони для вашої моделі та чи входить у ціну калібрування. Якщо у вас є власна деталь, погодьте її сумісність і гарантійні умови до візиту.</p>
+<a class="askPrice" href="https://inservic.com.ua/faqs/">Загальні відповіді InService про запчастини</a></div>
+<div><h3>Коли можна забрати пристрій?</h3>
+<p>Час перевірки й очікування деталі може відрізнятися. Погодьте дату відповіді після діагностики, а потім дату видачі. Збережіть документ із переліком робіт, умовами гарантії та контактами виконавця на випадок повторного збою.</p>
+<a class="askPrice" href="https://inservic.com.ua/umovy-nadannia-posluh-ta-vidpovidalnist-storin/">Умови надання послуг InService</a></div>
+</div></section>
 <section class="section" id="faq"><h2>Питання перед ремонтом</h2>
+<details><summary>Скільки коштує чистка PS5 у Харкові?</summary><p>Попередня ціна в InService за чистку PS5 від пилу без заміни термоінтерфейсу становить від 750 грн. Чистка із заміною термоінтерфейсу коштує від 1 850 грн за комплекс. Це два варіанти, а не дві суми до сплати.</p></details>
+<details><summary>Чи можна дізнатися ціну до візиту?</summary><p>Для чистки або заміни стіка є попередній прайс. Якщо консоль не вмикається, точну суму зазвичай можна визначити лише після перевірки. До візиту запитайте про оплату діагностики в разі відмови від ремонту.</p></details>
+<details><summary>Що робити, якщо після ремонту проблема повернулася?</summary><p>Зверніться до виконавця, зазначеного в документі про ремонт. Назвіть модель, дату ремонту й умови, за яких знову виникла проблема. Домовтеся про повторну перевірку та уточніть, чи діє гарантія на цю роботу.</p></details>
 <details><summary>Чи можна дізнатися ціну ремонту HDMI за фотографією?</summary><p>На фото можна побачити, чи пошкоджений роз’єм. Стан контактів і доріжок на платі не завжди видно зовні. Саме тому заміна порту й ремонт плати можуть коштувати по-різному.</p></details>
-<details><summary>Чи варто ремонтувати геймпад замість купівлі нового?</summary><p>Якщо проблема лише в одному стіку, порівняйте вартість його заміни разом із деталлю з ціною іншого геймпада. Якщо одночасно не тримає заряд акумулятор або не працюють кнопки, спершу дізнайтеся суму за всі роботи.</p></details>
 <details><summary>Чи збережеться мій прогрес у грі?</summary><p>Це залежить від несправності та стану сховища. Якщо консоль працює стабільно, зробіть резервну копію. Попередьте майстра, якщо на консолі є важливі збереження, і окремо погодьте будь-яке скидання системи. Пароль PSN повідомляти не потрібно.</p></details>
 <details><summary>Чи можна принести лише геймпад?</summary><p>Назвіть модель і опишіть проблему. Якщо контролер втрачає зв’язок, зазначте також модель консолі й чи працює підключення через USB. Майстер підкаже, чи потрібен увесь комплект.</p></details>
 <details><summary>Скільки триватиме ремонт і яка гарантія?</summary><p>Строк залежить від несправності та наявності запчастин. Після діагностики погодьте дату готовності, загальну суму й умови гарантії на роботу та деталі.</p></details>
 <details><summary>Чи приймаєте версії Slim і Pro?</summary><p>Перед візитом повідомте точну модель або надішліть фото маркування без серійного номера. Це допоможе уточнити можливість ремонту саме вашої версії та наявність сумісних деталей.</p></details>
-<details><summary>Як уточнити адресу приймання в Харкові та погодити відправлення з іншого міста?</summary><p>Зателефонуйте в InService до поїздки, щоб уточнити адресу приймання PlayStation. Перед відправленням з іншого міста погодьте з майстром можливість пересилання, реквізити, комплектацію й оплату доставки в обидва боки.</p></details>
 </section>
+<section class="section" id="visit">
+<h2>Куди звернутися в Харкові</h2>
+<div class="servicePair">
+<div><h3>Майстерні InService та відгуки</h3>
+<p>У Харкові два відділення InService з різними графіками. Спочатку уточніть, де приймуть саме вашу PlayStation. На сторінці контактів для кожного відділення є маршрут, години роботи, запис і відгуки Google про майстерню.</p>
+<a class="askPrice" href="https://inservic.com.ua/contact/">Відділення, маршрути й відгуки Google</a></div>
+<div><h3>Якщо ви з іншого міста</h3>
+<p>Перш ніж пакувати консоль, погодьте можливість пересилання, що додати до комплекту, реквізити отримувача та оплату доставки в обидва боки. Не відправляйте пристрій без підтвердження.</p>
+<a class="askPrice" href="https://t.me/inservice17?text=%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C!%20%D0%A7%D0%B8%20%D0%BC%D0%BE%D0%B6%D0%BD%D0%B0%20%D0%BD%D0%B0%D0%B4%D1%96%D1%81%D0%BB%D0%B0%D1%82%D0%B8%20PlayStation%20%D0%B7%20%D1%96%D0%BD%D1%88%D0%BE%D0%B3%D0%BE%20%D0%BC%D1%96%D1%81%D1%82%D0%B0%3F%20%D0%A9%D0%BE%20%D0%B4%D0%BE%D0%B4%D0%B0%D1%82%D0%B8%20%D0%B4%D0%BE%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%82%D1%83%20%D1%82%D0%B0%20%D1%85%D1%82%D0%BE%20%D0%BE%D0%BF%D0%BB%D0%B0%D1%87%D1%83%D1%94%20%D0%BF%D0%B5%D1%80%D0%B5%D1%81%D0%B8%D0%BB%D0%B0%D0%BD%D0%BD%D1%8F%20%D0%B2%20%D0%BE%D0%B1%D0%B8%D0%B4%D0%B2%D0%B0%20%D0%B1%D0%BE%D0%BA%D0%B8%3F">Запитати про відправлення</a></div>
+</div></section>
 <section class="contact" id="contact"><div><h2>Зв’язатися з InService</h2><p>Для початку достатньо одного повідомлення. Наприклад: «У мене PS4. Консоль вмикається, але телевізор пише “Немає сигналу”. Чи брати із собою HDMI-кабель?»</p></div>
 <div class="actions"><a class="button" href="tel:+380676526004">+38 (067) 652-60-04</a><a class="button secondary" href="https://t.me/inservice17" data-chat>Написати в Telegram</a></div></section>
 </div></main>
@@ -236,22 +344,55 @@ dialog .actions{margin:12px 0 6px;gap:8px}dialog .button{padding:10px 13px}dialo
   const dialog = $('#compose'), draft = $('#message'), questions = [...dialog.querySelectorAll('[data-ask]')];
   const saved = new Map();
   let model = '', editing = null, last = null;
-
+  const version = $('#version'), drive = $('#drive');
+  const variants = {PS5:['PS5','PS5 Slim','PS5 Pro','PS5 Digital Edition'],PS4:['PS4','PS4 Slim','PS4 Pro']};
   function filter(button) {
-    model = button?.dataset.model || '';
+    const family = button?.dataset.model || '';
     const group = button?.dataset.group;
     models.forEach(b => b.setAttribute('aria-pressed',String(b === button)));
+    if (family !== version.dataset.family) {
+      version.dataset.family = family;
+      version.replaceChildren(...(variants[family]||[]).map((v,i)=>new Option(i?v:family+' (без уточнення)',v)));
+      drive.value = '';
+    }
+    $('.version').hidden = !variants[family];
+    drive.hidden = $('.disk').hidden = family !== 'PS5';
+    model = version.value || family;
+    if (family === 'PS5' && drive.value) model += drive.value === 'yes' ? ' з дисководом' : ' без дисковода';
     items.forEach(el => {
-      el.hidden = !!group && !['both',group].includes(el.dataset.type);
+      const wrongGroup = group && !['both',group].includes(el.dataset.type);
+      el.hidden = !!wrongGroup || (el.id === 'ps-disc' && family === 'PS5' && drive.value === 'no');
       if (el.hidden) el.open = false;
     });
     $('#all').hidden = !model;
-    $('#selection').textContent = model ? model + ': виберіть несправність' : 'Усі пристрої';
+    $('#selection').textContent = model || 'Усі пристрої';
     last = null;
     updateChat();
   }
+  drive.onchange = () => filter(models.find(b=>b.dataset.model === version.dataset.family));
+  version.onchange = () => {
+    drive.value = version.value === 'PS5 Digital Edition' ? 'no' : '';
+    drive.onchange();
+  };
   models.forEach(b => b.onclick = () => filter(b));
   $('#all').onclick = () => { filter(null); models[0].focus(); };
+  function showIssue(hash, device) {
+    const item = items.find(el => '#'+el.id === hash);
+    if (!item) return;
+    if (device) filter(models.find(b=>b.dataset.model === device));
+    if (item.hidden) filter(null);
+    item.open = true;
+    item.querySelector('summary').focus({preventScroll:true});
+    item.scrollIntoView({block:'start'});
+  }
+  document.querySelectorAll('.jump').forEach(a => a.addEventListener('click',e=>{
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    if (location.hash !== a.hash) history.pushState(null,'',a.hash);
+    showIssue(a.hash,a.dataset.for);
+  }));
+  window.addEventListener('hashchange',()=>showIssue(location.hash));
+  showIssue(location.hash);
 
   function updateChat() {
     chats.forEach(a => a.textContent = last ? 'Продовжити чернетку' : 'Написати в Telegram');
