@@ -25,7 +25,7 @@ caption{text-align:left;font:600 20px/1.35 var(--heading-font);padding:0 0 15px}
 .models button{display:flex;align-items:center;justify-content:center;gap:8px;min-width:0;background:#fff;border:1px solid #ccc;border-radius:3px;padding:5px;font:600 16px/1.3 var(--heading-font)}
 .models button:hover,.models button[aria-pressed=true]{background:var(--warm);border-color:var(--orange);color:#ac3700}
 .models button[aria-pressed=true]{box-shadow:inset 0 -3px var(--orange)}
-.thumb{background:url(devices.png) var(--x) 99%/400% auto no-repeat;mix-blend-mode:multiply;width:32%;max-width:70px;aspect-ratio:1;flex:none}
+.thumb{background:url(../playstation/devices.png) var(--x) 99%/400% auto no-repeat;mix-blend-mode:multiply;width:32%;max-width:70px;aspect-ratio:1;flex:none}
 .enabled .picker{display:flex!important;align-items:center;justify-content:space-between;font-size:14px;color:#565656;min-height:50px;gap:8px}
 .picker button{background:none;border:0;padding:10px 0;flex:none}
 main details{border:none;border-bottom:1px solid var(--line);margin:0;scroll-margin-top:14px}
@@ -112,36 +112,21 @@ dialog .actions{margin:12px 0 6px;gap:8px}dialog .button{padding:10px 13px}dialo
 </style>
 <style>
 main a:not(.button){color:#a0390c}main .section h2{margin-bottom:14px}
-.families,.brand,.cost-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
-.introConsoles{padding:36px 0}.family{display:flex;flex-direction:column;align-items:center;text-align:center;text-decoration:none;padding:10px 0 5px}
-.console-art{width:100%;max-width:290px;height:auto;transition:transform .2s ease}
-.family:hover .console-art,.family:focus-visible .console-art{transform:translateY(-5px)}
-.bname{font:600 23px/1.35 var(--heading-font);color:#333;margin-top:12px}
-.range{color:#555;font-size:15px;margin:6px 0 18px}.family .button{margin-top:auto;min-width:184px}
-.family:hover .button{background:#9e360c}
-.brand{grid-template-columns:1.28fr 1fr;gap:46px}.brand,.cost,#faq{scroll-margin-top:12px}
-main details{margin:0;border:0;border-bottom:1px solid var(--line)}main summary{list-style:none;padding:16px 0;display:flex;justify-content:space-between;align-items:center;gap:16px}
-main summary::-webkit-details-marker{display:none}main summary:after{content:'+';font-size:22px;line-height:1;color:var(--action)}
-main [open] summary{color:#a0390c}main [open] summary:after{content:'−'}main details p{padding:0 12px 18px 0;font-size:15px;max-width:900px}
+.brand{display:grid;grid-template-columns:1.28fr 1fr;gap:46px}
 .quote{padding:24px 26px;background:#f6f6f6;border-top:3px solid var(--orange);align-self:start;min-width:0}
 .quote label{display:block;font-size:14px;font-weight:600;margin:10px 0}
 .quote select,.quote textarea{display:block;width:100%;margin-top:4px;padding:8px 10px;line-height:1.4;background:white;border:1px solid #ccc;font:400 15px/1.4 var(--body-font);color:#333;border-radius:3px;text-overflow:ellipsis}
 .quote textarea{resize:vertical}.quote small{display:block;margin-top:10px;line-height:1.45}
-.quote .button{margin-top:5px}.cost-grid{grid-template-columns:1fr 1fr;margin-top:22px}.cost-grid>div{border-left:3px solid #ddd;padding-left:18px}.cost-grid p{margin-bottom:8px}
-.visit{margin:36px 0;padding:28px;background:#f5f5f5}.visit h2{font-size:26px;margin-bottom:12px}.visit .actions{align-items:center;margin-bottom:0}
+.quote .button{margin-top:5px}
+.quote select,.quote textarea{font-size:16px}.quote .button{width:100%}.cost-grid{gap:22px}
 [hidden]{display:none!important}
 @media(min-width:801px) and (max-width:1120px){.title-banner h1{max-width:62%}}
-@media(max-width:940px){.families{gap:15px}.brand{gap:20px;grid-template-columns:1fr 1fr}.brand h2{font-size:24px}.bname{font-size:20px}.range{font-size:14px}.quote{padding:16px}}
+@media(max-width:940px){.brand{gap:20px;grid-template-columns:1fr 1fr}.brand h2{font-size:24px}.quote{padding:16px}}
 @media(max-width:740px){
-.brand,.cost-grid,.families{grid-template-columns:1fr}.families{gap:0}
-.family{display:grid;grid-template-columns:32% auto 16px;column-gap:9px;justify-items:start;align-items:center;text-align:left;border-top:1px solid var(--line);padding:11px 0}
-.console-art{grid-column:1;grid-row:1/3}.bname{margin:0;font-size:18px;align-self:end}
-.range{margin:3px 0 0;font-size:13px;line-height:1.4;align-self:start}
-.family .button{display:none}.family:after{content:'›';font-size:26px;grid-column:3;grid-row:1/3;color:var(--action)}
-.section{padding:24px 0}.section h2,.visit h2{font-size:22px}.section p,main summary{font-size:15px}.visit{padding:17px;margin:24px 0}
-.quote select,.quote textarea{font-size:16px}.quote .button{width:100%}.cost-grid{gap:22px}
-}
-@media(prefers-reduced-motion:reduce){.console-art{transition:none}.family:hover .console-art{transform:none}}
+.brand{grid-template-columns:1fr}.section{padding:24px 0}.section h2{font-size:22px}.section p,main summary{font-size:15px}
+.quote select,.quote textarea{font-size:16px}.quote .button{width:100%}}
+#platforms{scroll-margin-top:0}
+.start h2{text-wrap:balance}
 </style><style>
 .quickPS{position:sticky;top:0;z-index:5;display:flex;align-items:stretch;gap:26px;background:#fff;border-bottom:1px solid #ddd;box-shadow:0 6px 6px -9px #1116}
 .quickPS a{display:flex;align-items:center;min-height:50px;text-decoration:none;font-size:15px;font-weight:600;border-bottom:2px solid transparent}
@@ -179,18 +164,15 @@ main .contact .actions{display:grid}
 <a class="skip-link" href="#content">Перейти до змісту</a><div class="topbar"><div class="wrap topbar-inner"><div class="topbar-address"><span>Сервісний центр InService у Харкові</span><span>Адресу приймання консолей уточніть телефоном</span></div><a href="mailto:inservice.vip@gmail.com">inservice.vip@gmail.com</a><a href="https://t.me/inservice58">Telegram</a></div></div>
 <header class="header"><div class="wrap header-main"><a href="https://inservic.com.ua/" aria-label="InService, головна"><img class="logo" src="../data-recovery/inservice-logo-header.png" alt="InService" width="220" height="50"></a><div class="header-meta"><div class="header-group"><svg class="header-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m6.6 10.8 2.6-2.6-3-6L1 4c0 10.5 8.5 19 19 19l1.8-5.2-6-3-2.6 2.6a15.4 15.4 0 0 1-6.6-6.6Z"/></svg><div><div class="header-label">ТЕЛЕФОНИ</div><a class="header-phone" href="tel:+380676526004">+38 (067) 652-60-04</a><a class="header-phone" href="tel:+380665474037">+38 (066) 547-40-37</a></div></div><div class="header-group hours"><svg class="header-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M12 5v8H7" fill="none" stroke="currentColor" stroke-width="2.5"/></svg><div><div class="header-label">ГРАФІК РОБОТИ</div><div class="header-hours">ПН - СБ: 09:00 - 19:00<br>НД: 09:00 - 18:00</div></div></div></div></div><nav class="wrap site-menu" aria-label="Головне меню"><a href="https://inservic.com.ua/posluhy-u-kharkovi/">ПОСЛУГИ У ХАРКОВІ</a><a href="https://inservic.com.ua/blog/">АКЦІЇ</a><a href="https://inservic.com.ua/contact/">КОНТАКТИ</a><a href="https://inservic.com.ua/about-us/">ПРО НАС</a><span class="language" aria-label="Українська версія"><span class="flag" aria-hidden="true"></span>UA</span></nav><div class="wrap"><details class="mobile-menu"><summary>МЕНЮ САЙТУ</summary><nav aria-label="Мобільне меню"><a href="https://inservic.com.ua/posluhy-u-kharkovi/">ПОСЛУГИ У ХАРКОВІ</a><a href="https://inservic.com.ua/blog/">АКЦІЇ</a><a href="https://inservic.com.ua/contact/">КОНТАКТИ</a><a href="https://inservic.com.ua/about-us/">ПРО НАС</a></nav></details></div></header>
 <section class="title-banner" aria-labelledby="page-title"><div class="wrap"><h1 id="page-title">Ремонт ігрових консолей у Харкові</h1><div class="breadcrumbs"><a href="https://inservic.com.ua/">InService</a><span>»</span><a href="https://inservic.com.ua/service/">Послуги</a><span>»</span>Ігрові консолі</div></div></section>
-<main id="content"><div class="wrap"><section class="section introConsoles"><h2>Яку приставку потрібно відремонтувати?</h2>
-<p>Оберіть свою консоль або геймпад. Якщо не знаєте модель, надішліть <a href="https://t.me/inservice58">фото майстру</a> або зателефонуйте <a href="tel:+380676526004">+38 (067) 652-60-04</a>.</p>
-<nav class="families" aria-label="Обрати консоль"><a class="family" href="#playstation"><svg class="console-art" aria-hidden="true" viewBox="0 0 310 168" xmlns="http://www.w3.org/2000/svg"><ellipse cx="153" cy="152" rx="105" ry="7" fill="#eaeaec"/><defs><linearGradient id="shell"><stop stop-color="#f9fafc"/><stop offset="1" stop-color="#bcc1cf"/></linearGradient></defs>
-<ellipse cx="124" cy="148" rx="50" ry="7" fill="#242732"/>
-<path d="M99 18L150 12L159 146L92 148Z" fill="#171c2a"/>
-<path d="M83 11L114 25Q119 67 114 145L79 139Q96 84 83 11Z" fill="url(#shell)" stroke="#b6bac6"/>
-<path d="M116 26L119 72M139 21L136 74" stroke="#3987fb" stroke-width="3"/>
-<path d="M138 22L172 6Q156 80 174 143L136 146Q131 85 138 22Z" fill="url(#shell)" stroke="#b6bac6"/>
-<path d="M125 95v9m0 7v7" stroke="#737882" stroke-width="2"/><g transform="translate(124 89)"><path d="M12 12Q18 0 33 4L43 7H83L94 4Q109 0 115 13Q126 37 125 59Q122 73 110 64L88 43H37L16 64Q2 73 1 57Q2 33 12 12Z" fill="#f1f2f6" stroke="#b0b4c0" stroke-width="1.5"/><path d="M29 9H96L87 41H38Z" fill="#1c1e25"/><rect x="44" y="10" width="38" height="15" rx="5" fill="#f1f2f6"/><g fill="#282b32" stroke="#686970" stroke-width="1.4"><circle cx="44" cy="36" r="8"/><circle cx="80" cy="36" r="8"/></g><path d="M24 22h12m-6 -6v12" fill="none" stroke="#383942" stroke-width="3"/><g fill="#404552"><circle cx="97" cy="14" r="2.7"/><circle cx="97" cy="29" r="2.7"/><circle cx="89.5" cy="21.5" r="2.7"/><circle cx="104.5" cy="21.5" r="2.7"/></g></g></svg><span class="bname">PlayStation</span><span class="range">PS4, PS5, DualShock 4, DualSense</span><span class="button">Ремонт PlayStation</span></a>
-<a class="family" href="#xbox"><svg class="console-art" aria-hidden="true" viewBox="0 0 310 168" xmlns="http://www.w3.org/2000/svg"><ellipse cx="153" cy="152" rx="105" ry="7" fill="#eaeaec"/><defs><pattern id="vent" width="7" height="5" patternUnits="userSpaceOnUse"><circle cx="3" cy="2.5" r="2.1" fill="#1c251d"/></pattern><linearGradient id="tower"><stop stop-color="#414447"/><stop offset="1" stop-color="#26282c"/></linearGradient></defs><path d="M70 25L147 31V151L70 145Z" fill="url(#tower)"/><path d="M147 31L183 17V137L147 151Z" fill="#181a1d"/><path d="M70 25L105 11L183 17L147 31Z" fill="#659641"/><path d="M70 25L105 11L183 17L147 31Z" fill="url(#vent)"/><path d="M82 89V134" stroke="#0c0c0d" stroke-width="3"/><circle cx="83" cy="41" r="5" fill="#fff"/><path d="M80 38L86 44M86 38L80 44" stroke="#26282c" stroke-width="1.2"/><g transform="translate(132 89)"><path d="M12 12Q18 0 33 4L43 7H83L94 4Q109 0 115 13Q126 37 125 59Q122 73 110 64L88 43H37L16 64Q2 73 1 57Q2 33 12 12Z" fill="#33363b" stroke="#17191a" stroke-width="1.5"/><path d="M29 9H96L87 41H38Z" fill="#1c1e25"/><rect x="44" y="10" width="38" height="15" rx="5" fill="#33363b"/><g fill="#282b32" stroke="#686970" stroke-width="1.4"><circle cx="31" cy="23" r="8"/><circle cx="80" cy="36" r="8"/></g><path d="M37 35h12m-6 -6v12" fill="none" stroke="#a0a4b1" stroke-width="3"/><g fill="#8fd451"><circle cx="97" cy="14" r="2.7"/><circle cx="97" cy="29" r="2.7"/><circle cx="89.5" cy="21.5" r="2.7"/><circle cx="104.5" cy="21.5" r="2.7"/></g></g></svg><span class="bname">Xbox</span><span class="range">Xbox One, Series S, Series X</span><span class="button">Ремонт Xbox</span></a>
-<a class="family" href="#nintendo"><svg class="console-art" aria-hidden="true" viewBox="0 0 310 168" xmlns="http://www.w3.org/2000/svg"><ellipse cx="153" cy="152" rx="105" ry="7" fill="#eaeaec"/><g transform="rotate(-8 155 85)"><rect x="26" y="28" width="258" height="116" rx="29" fill="#202327"/><path d="M63 28H55Q26 28 26 58V114Q26 144 55 144H63Z" fill="#10bde0"/><path d="M247 28H255Q284 28 284 58V114Q284 144 255 144H247Z" fill="#f45346"/><rect x="76" y="39" width="158" height="94" rx="4" fill="#244969"/><circle cx="178" cy="79" r="28" fill="#ffb060"/><path d="M76 110L120 70L168 108L204 84L234 108V133H76Z" fill="#497f96"/><path d="M76 117L110 103L154 118L211 93L234 110V133H76Z" fill="#142d47"/><g fill="#202327" stroke="#474a4f" stroke-width="2"><circle cx="45" cy="61" r="12"/><circle cx="265" cy="104" r="12"/></g><path d="M36 97H54M45 88V106" stroke="#282c35" stroke-width="5"/><g fill="#242631"><circle cx="256" cy="64" r="4"/><circle cx="274" cy="64" r="4"/><circle cx="265" cy="55" r="4"/><circle cx="265" cy="73" r="4"/></g></g></svg><span class="bname">Nintendo Switch</span><span class="range">Switch, Lite, OLED, Joy-Con</span><span class="button">Ремонт Nintendo</span></a></nav></section>
-<nav class="quickPS" aria-label="Розділи сторінки"><a href="#playstation">PlayStation</a><a href="#xbox">Xbox</a><a href="#nintendo">Nintendo</a><a href="#price">Ціни</a><a href="#visit">Контакти</a></nav><section class="section" id="playstation">
+<main id="content"><div class="wrap"><section class="start">
+<article>
+<h2>PlayStation, Xbox та Nintendo Switch</h2>
+<p>На PS4 чи PS5 немає зображення, Xbox вимикається під час гри або на Nintendo Switch стік тягне вбік? Оберіть консоль чи геймпад або напишіть майстру InService.</p>
+<div class="actions"><a class="button" href="tel:+380676526004">Зателефонувати</a><a class="button secondary" href="https://t.me/inservice58" data-chat>Написати в Telegram</a></div>
+<nav aria-label="На сторінці"><a href="#price">Ціни на ремонт</a><a href="#platforms">Обрати консоль</a><a href="#handover">Як здати в ремонт</a><a href="#faq">Часті питання</a></nav>
+</article>
+<div class="products"><img src="../playstation/devices.png" width="1254" height="1254" alt="Ілюстрація: консолі PS5, PS4 та геймпад DualSense" fetchpriority="high"></div></section>
+<nav id="platforms" class="quickPS" aria-label="Розділи сторінки"><a href="#playstation">PlayStation</a><a href="#xbox">Xbox</a><a href="#nintendo">Nintendo</a><a href="#price">Ціни</a><a href="#visit">Контакти</a></nav><section class="section" id="playstation">
 <h2 id="situations">Ремонт PlayStation у Харкові</h2>
 <div class="inlineLinks"><a href="#ps-price">Ціни на ремонт PS4 і PS5</a><a href="https://t.me/inservice58" data-chat>Написати в Telegram</a><a href="#cleaning">Чистка консолі</a><a href="#gamepads">Ремонт геймпадів</a></div>
 <p>Для PS4 і PS5 важлива версія консолі. Якщо не знаєте її точно, достатньо назвати модель або надіслати фото маркування без серійного номера. Приймання конкретної версії підтвердьте до візиту.</p>
