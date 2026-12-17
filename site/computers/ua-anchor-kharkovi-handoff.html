@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Ремонт комп’ютерів у Харкові | Правки для верстальника InService</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:980px;color:#292b30;font:16px/1.6 "Segoe UI",sans-serif;padding:24px}header{border-top:5px solid #ee591e;padding-top:12px}h1,h2,h3{line-height:1.23}h1{font-size:clamp(27px,4vw,36px)}h2{font-size:22px;margin-top:32px}h3{font-size:18px}a{color:#953700;text-underline-offset:3px}p,li{max-width:80ch}li+li{margin-top:8px}article{padding:18px 22px;background:#f8f8f7;border-left:4px solid #ee591e}article h2{margin:0 0 8px}del{color:#983522}ins{color:#146340;text-decoration:none;font-weight:600}small{color:#595b5e}code{overflow-wrap:anywhere}table{width:100%;border-collapse:collapse;font-size:15px}th,td{padding:9px 5px;text-align:left;border-bottom:1px solid #ddd;vertical-align:top}th{background:#f7f7f6}ul,ol{padding-left:22px}@media(max-width:540px){body{padding:16px}article{padding:14px}td,th{font-size:13px}}@media print{body{padding:0;font-size:12px}article,tr{break-inside:avoid}}
+</style></head>
+<body><header><strong>InService</strong> · UA / Харків · 17.12.2026
+<h1>Ремонт комп’ютерів: виправлення назви міста</h1>
+<p>Правки для верстальника. Не опубліковано у WordPress. Мета: усунути неправильне написання в назві послуги та посиланнях без зміни адрес сторінок.</p></header>
+<article><h2>Як має виглядати сторінка</h2>
+<small>H1 · назва послуги</small><h3>Ремонт комп’ютерів у Харкові</h3>
+<small>Перший H2 і пункт змісту</small><h3>Ремонт та обслуговування комп’ютерів у Харкові</h3>
+<small>Анкор у переліку суміжних послуг</small><br><a href="https://inservic.com.ua/service/rem-komp/">Ремонт комп’ютерів у Харкові</a></article>
+<h2>1. Спочатку змінити джерело назви</h2>
+<p>На <a href="https://inservic.com.ua/service/rem-komp/">українській сторінці послуги</a> (№52) замінювати лише <del>Харькові</del> на <ins>Харкові</ins>. Зберегти наявний апостроф та форматування кожного поля. Не запускати глобальну заміну.</p>
+<ol><li>Зберегти вихідні поля. У назві запису перевірити збіг із H1. Якщо назву виводить тема, виправити запис, а не шаблон. Не додавати другий H1.</li>
+<li>Виправити перший H2 у контенті. Перевірити кінцевий елемент хлібних крихт і перший пункт змісту після генерації. Не змінювати ціль посилання змісту вручну: перевірити перехід до H2.</li>
+<li>У наявному JSON-LD з класом <code>saswp-custom-schema-markup-output</code> перевірити <code>RepairService.name</code>. Якщо після зміни назви помилка залишилася, редагувати тільки поле name в джерелі. Не додавати другу сутність.</li>
+<li>Після оновлення перевірити карту сайту й динамічні картки <code>.su-post</code>. Не вставляти текст вручну замість автоматичної добірки. Її склад може змінюватися.</li></ol>
+<h2>2. Перевірити п’ять посилань у контенті</h2>
+<p>Залишити <code>href="https://inservic.com.ua/service/rem-komp/"</code>. Виправляти тільки видимий текст, якщо помилка досі є. Для повторної генерації використати виправлену назву, інакше старі підписи повернуться.</p>
+<table><thead><tr><th>Сторінка</th><th>Текст посилання</th><th>Також у .su-post при огляді</th></tr></thead><tbody>
+<tr><td><a href="https://inservic.com.ua/service/notebook/">Ноутбуки</a> №48</td><td>Ремонт комп’ютерів у Харкові</td><td>Ні</td></tr>
+<tr><td><a href="https://inservic.com.ua/service/planshet/">Планшети</a> №1965</td><td>Ремонт комп’ютерів у Харкові</td><td>Ні</td></tr>
+<tr><td><a href="https://inservic.com.ua/service/smartfon/">Смартфони</a> №1917</td><td>Ремонт комп’ютерів у Харкові</td><td>Так</td></tr>
+<tr><td><a href="https://inservic.com.ua/service/vyiznyj-komp-iuternyj-majster-vid-inservice/">Виїзний майстер</a> №2430</td><td>Ремонт комп’ютерів у Харкові</td><td>Так</td></tr>
+<tr><td><a href="https://inservic.com.ua/service/servisnyj-tsentr-z-remontu-komp-iuteriv-inservice-u-kharkovi/">Майстерня</a> №2432</td><td>Ремонт комп’ютерів у Харкові</td><td>Так</td></tr>
+</tbody></table>
+<h2>3. Не дублювати роботи</h2>
+<ul><li>Перевірено 11 початкових адрес, 10 різних кінцевих сторінок. <a href="https://inservic.com.ua/service/tablet/">/service/tablet/</a> відкриває /service/planshet/. Не створювати окремого завдання для старої адреси.</li>
+<li>Помилку видно на 8 кінцевих сторінках: послуга №52, п’ять сторінок таблиці, <a href="https://inservic.com.ua/mapa-sajtu/">мапа сайту</a> та <a href="https://inservic.com.ua/service/tekhnchne-obslugovuvannya-ta-remont-benzinovikh-generatoriv/">бензинові генератори</a>. На останній перевірити автоматичний блок.</li>
+<li>На сторінках <a href="https://inservic.com.ua/service/rem-hol/">холодильників</a> і <a href="https://inservic.com.ua/service/tekhnchne-obslugovuvannya-ta-remont-dizelnikh-generatoriv/">дизельних генераторів</a> під час огляду помилки не видно. Не редагувати без повторного виявлення.</li></ul>
+<h2>SEO і перевірка перед передачею</h2>
+<p>Мова uk-UA. Запит «ремонт комп’ютерів Харків». Намір: місцевий сервіс для ПК. У title назва міста вже правильна. Title, description, FAQ, canonical, hreflang, URL, ціни та спільне оформлення залишити без змін. <a href="https://inservic.com.ua/ru/service/remont-obsluzhyvanyia-kompiuterov-inservice-kha/">Російська версія</a> має інше правильне закінчення, не редагувати.</p>
+<p><strong>Повторне рев’ю:</strong> у зразку H1, H2 та анкор узгоджені. Текст назви для структурованих даних має збігатися з видимою послугою. Виправлення не змінює умови послуги чи пошуковий намір. Ефект на позиції не оцінювався.</p>
+<p><strong>Приймання після погодженого впровадження:</strong> один H1, правильний перший H2, справний зміст, нуль збігів «Харькові» на перевірених UA-сторінках і в їх JSON-LD, коректний розбір JSON, незмінні адреси й RU-пара. Перевірити також сторінку без авторизації. Зафіксувати дату впровадження окремо.</p>
+</body></html>
